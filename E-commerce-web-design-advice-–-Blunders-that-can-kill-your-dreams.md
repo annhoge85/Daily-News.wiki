@@ -1,6 +1,6 @@
 The ultimate goal of web designing is about making the journey of the online buyers to the checkout as easy and quick as possible. We have all visited e-commerce websites whenever we have looked for buying something online. You must have seen a nice product popping up in Google ads and as soon as you clicked on it and reached the website, you found you’ve reached a site where you have to go through a maze for a successful checkout. Didn’t you immediately bounce out of the site?
 
-Well, e-commerce [web design](https://www.magicdust.com.au/web-design/) is not about making the online store pleasing in an aesthetic manner but more importantly, it is all about helping them complete the order as easily and fast as possible. If you too are looking for tips to design your e-commerce website, you may follow the advice given below. 
+Well, e-commerce [webdesign](https://www.magicdust.com.au/web-design/) is not about making the online store pleasing in an aesthetic manner but more importantly, it is all about helping them complete the order as easily and fast as possible. If you too are looking for tips to design your e-commerce website, you may follow the advice given below. 
 
 **#1: Allow customers to refine and streamline their options**
 
