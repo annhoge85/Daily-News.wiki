@@ -6,7 +6,7 @@ Being a nation having adequate facilities in medical treatments, the dental impl
 
 Most of the hospitals in Mexico are newly built or reconstructed. Therefore, these state-of-the-art facilities leave no stone unturned in impressing you. The decoration of the hospitals is one main reason for which you should be looking forward to get treatment here. 
 
-**Treatment available at Mexico’s dental hospital **
+**Treatment available at Mexico’s dental hospital**
 
 In dental hospitals of Mexico, there are numerous treatments available to make sure you have a sound dental health. These treatments are affordable in a price that falls well within the budget that you have decided. Dental implants are really effective for recovering from any tooth related problem that you are suffering from. 
 
@@ -18,7 +18,7 @@ Dental implants work in some specific situations. When your tooth is a bit hapha
 
 The surgery is not that massive and helps in making your teeth really healthy. Many years before as well, this technology were used to full scale. In the current times also, there is a massive advancement in the pre-existing techniques. So, to sum it up, the dental implants are really effective and worth the invested money and time. 
 
-**Cost of Mexico’s dental implants **
+**Cost of Mexico’s dental implants**
 
 Dental implants in Mexico are very effectively helping people to have good oral health. There could be some conceptions regarding the cost and pricing of this treatment. But overall, this treatment is highly affordable which ensures you get well soon in a speedy way. These dental implants are not that costly therefore look forward to have these implants to resolve some tooth issues. 
 
