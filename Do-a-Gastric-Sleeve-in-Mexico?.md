@@ -5,9 +5,13 @@ There are a lot of people who are overweight and are unable to change this statu
 **Reasons for Being Overweight** 
 
 ●	There are many who are in this condition due to excessive eating
+
 ●	Several are in the condition of being overweight due to some kind of medication wherein the side effects are that of weight gain
+
 ●	Some are in this condition of being fat due to being a diabetic
+
 ●	A lot many people do not exercise regularly and routinely and thus develop complications, problems and lethargic bodies 
+
 ●	There are many people who are in this condition due to poor lifestyle and habits
 
 **The Solution**
