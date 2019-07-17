@@ -1,6 +1,6 @@
 The relationship between advancements in technology and law forms two crucial areas for debate and in-depth discussions. These elements are intertwined, and each complements the other. Actually, no discussion can be complete without recognizing the importance of each field.
  
-In all discussions about the future of the legal profession, according to <a href"https://mymodernlaw.com/service-areas/mesa-family-law-attorney/">Modern Law</a>, there must be a consideration of how technology can reshape and transform that future. The same way, all discussions about the advancements in technology and their implementation must recognize the role of the specific legal frame in which it is likely to operate in. Here is how technology is being implemented and enhancing different processes in the legal field. 
+In all discussions about the future of the legal profession, according to <a href="https://mymodernlaw.com/service-areas/mesa-family-law-attorney/">Modern Law</a>, there must be a consideration of how technology can reshape and transform that future. The same way, all discussions about the advancements in technology and their implementation must recognize the role of the specific legal frame in which it is likely to operate in. Here is how technology is being implemented and enhancing different processes in the legal field. 
 
 Implementation of tech in law organizations
 
