@@ -7,13 +7,21 @@ So what are digital assets and what happens to shared accounts when your marriag
 Digital assets are items or property stored in binary or digital format. They include things like:
 
 ●	Movie collections
+
 ●	Flyer miles
+
 ●	Digital libraries
+
 ●	Online gaming accounts
+
 ●	Digital music
+
 ●	Digital documents like financial records
+
 ●	Social media accounts for business reasons
+
 ●	Software bundles utilized for productivity 
+
 ●	[Cryptocurrencies](https://en.wikipedia.org/wiki/Cryptocurrency) accounts 
 
 **Digital photos** 
