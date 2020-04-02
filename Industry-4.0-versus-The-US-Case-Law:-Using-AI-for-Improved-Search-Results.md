@@ -6,10 +6,15 @@ The US case law
 
 The US case law is divided up into the following sections: 
 
+
 ●	Supreme court cases 
+
 ●	State supreme court cases 
+
 ●	Courts of appeal cases 
+
 ●	Case law topical index 
+
 
 And, while there doesn’t seem to be a total number of all the cases available online, it is reasonable to assume that there could very well be hundreds of thousands of cases listed in the US case law. The first cases in the Supreme court case law are dated October 19, 1789. 
 
