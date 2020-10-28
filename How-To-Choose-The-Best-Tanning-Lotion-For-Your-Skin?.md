@@ -7,7 +7,7 @@ You reach to a cosmetic store and find a range of branded tanning lotions. It be
 * What type of tanning do you want?
 * What kind of skin do you have?
 
-**Three Ways To Tan Your Body Perfectly: **
+**Three Ways To Tan Your Body Perfectly:**
 
 Check out the three ways to easily get your body tanned. 
 
