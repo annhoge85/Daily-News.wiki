@@ -1,6 +1,6 @@
 If you or your loved one is planning to file a compensation claim, stop right there. Do you already have a personal injury lawyer to cover the legal paperwork? If not, it is time that you hire the best [injury attorney](https://naqvilaw.com/) for your compensation claim. 
 
-![](https://cdn4.vectorstock.com/i/1000x1000/28/38/compensation-claim-rubber-stamp-vector-12442838.jpg)
+![](https://www.coloradopersonalinjuryhelp.com/wp-content/uploads/2019/08/Colorado-Workers-Compensation.jpg)
 
 Why? No matter how knowledgeable you are about your rights, only an experienced attorney can help you win the courtroom. In many scenarios, petitioners commit silly errors that can eventually mess up the entire case. But with a lawyer by your side, you never have to worry about such mistakes. Some of these common errors are:
 
