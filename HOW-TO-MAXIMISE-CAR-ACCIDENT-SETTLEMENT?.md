@@ -23,7 +23,7 @@ This person's car should also be taken to a trustworthy repair in addition to ge
 Any proof that the aggrieved party is exaggerating their injuries or that the damage was caused by something unrelated to the accident is a red flag for the insurance company. One of the most common mistakes people make after a car accident is not seeking immediate medical attention for their injuries. 
 The wounded party must take any medication or treatment prescribed by their medical practitioner for their injuries. Because of this, the insurance company can argue that person isn't as injured as they claim or that an extra injury that isn't related to the event occurred. Even if an injury doesn't appear to be life-threatening, it's a good idea to get it checked out. Make sure you don't post anything on social media that could be used against you by an insurance company investigator.
 
-**FINAL THOUGHTS **
+**FINAL THOUGHTS**
 
 Millions of dollars have been awarded to people injured and accident victims by this firm. Please call the Legal Firms injury headquarters at 7s to report a vehicle accident in which you or a loved one was hurt because of another person's negligence. A personal injury lawyer has successfully represented injured victims of car accidents. You may trust him with your legal issues.
 I can assure you that your case will be handled with the utmost respect, professionalism, and tenacity by this team. You deserve respect; therefore, let them express it. If they fail to secure your case, you owe them nothing. Free legal advice is available by calling their office now.
